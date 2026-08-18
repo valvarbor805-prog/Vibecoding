@@ -22,10 +22,10 @@ const config = {
   // Identidad del producto
   // -----------------------------------------------------------
   app: {
-    name: "Vibecoding",
+    name: "Gato es Taza",
     description:
-      "Plantilla del curso Vibe Code con Change and Code. Publica tu landing y usa la IA para construir tu negocio.",
-    domain: "vibecoding.dev", // sin https://, sin www
+      "Cafetería y tienda para quienes aman el café: granos, tazas y accesorios para que ninguna mañana empiece mal.",
+    domain: "gatoestaza.com", // sin https://, sin www
     locale: "es", // "es" | "en"
     // URL pública: usa NEXT_PUBLIC_APP_URL en .env. En este config solo definimos el default.
     defaultUrl: "http://localhost:3000",
@@ -36,7 +36,7 @@ const config = {
   // -----------------------------------------------------------
   brand: {
     // Color primario en HEX. DaisyUI lo aplica como --color-primary via theme.
-    primary: "#0ea5e9", // sky-500 (azul cielo)
+    primary: "#8d60ab",
     // Logo: puede ser texto o ruta a /public/logo.svg
     logoText: "Vibecoding",
     logoSrc: null,
@@ -114,9 +114,8 @@ const config = {
     ],
     hero: {
       eyebrow: "Curso Vibe Code · Change and Code",
-      title: "Publica tu landing y ponle IA a tu negocio.",
-      subtitle:
-        "Esta plantilla es tu punto de partida en el curso: página lista para publicar, captura de leads y IA integrada. Tú la haces tuya describiendo lo que quieres — la IA escribe el código.",
+      title: "Gato es taza",
+      subtitle: "un cafe purrfecto",
       cta: { label: "Apúntate a la lista", href: "#waitlist" },
       ctaSecondary: { label: "Ver docs", href: "/docs" },
     },
@@ -149,34 +148,19 @@ const config = {
       subtitle: "Tú te enfocas en tu negocio; la plantilla pone la parte técnica.",
       items: [
         {
-          icon: "Rocket",
-          title: "Landing lista para publicar",
-          body: "Edita config.js con los textos de tu negocio y tienes página propia con URL pública.",
+          icon: "CupSoda",
+          title: "Tazas",
+          body: "Vasos y tazas con diseños únicos para que cada sorbo se sienta especial.",
         },
         {
-          icon: "Users",
-          title: "Leads sin hojas de cálculo",
-          body: "Formulario de registro + panel /admin para ver a cada interesado, con fecha y fuente.",
+          icon: "Coffee",
+          title: "Café",
+          body: "Granos seleccionados y recién tostados para empezar el día con el aroma correcto.",
         },
         {
-          icon: "Database",
-          title: "Base de datos + login",
-          body: "Supabase con tablas pre-modeladas, seguridad RLS y entrada con Google. Sin diseñar nada desde cero.",
-        },
-        {
-          icon: "Mail",
-          title: "Emails automáticos",
-          body: "Resend manda la bienvenida y los avisos de tu negocio por ti.",
-        },
-        {
-          icon: "Sparkles",
-          title: "IA integrada",
-          body: "Chat con tus datos, tool use y structured outputs listos para activar cuando los necesites.",
-        },
-        {
-          icon: "Bot",
-          title: "Agentes (opcional)",
-          body: "Si tu negocio tiene tareas de varios pasos, trae agentes LangGraph para que la IA trabaje sola.",
+          icon: "ShoppingBag",
+          title: "Accesorios",
+          body: "Cafeteras, molinos y todo lo que necesitas para preparar tu taza en casa.",
         },
       ],
     },
@@ -185,20 +169,20 @@ const config = {
       title: "Lo que todos preguntan antes de arrancar.",
       items: [
         {
-          q: "¿Necesito saber programar?",
-          a: "No. El curso asume emprendedores no técnicos. Construyes describiéndole a la IA lo que quieres; la plantilla hace el resto.",
+          q: "¿Puedo comprar en línea y recoger en la cafetería?",
+          a: "Sí. Compras por la web, te avisamos cuando esté listo y pasas a recogerlo sin fila.",
         },
         {
-          q: "¿Cuánto cuesta correr esto?",
-          a: "Vercel y Supabase tienen planes gratuitos generosos. OpenAI cobra por uso: con gpt-4o-mini, el costo de un MVP del curso ronda US$5-20.",
+          q: "¿Qué variedades de café tienen?",
+          a: "Trabajamos granos de origen único y mezclas de la casa; te ayudamos a elegir según cómo te guste tomarlo.",
         },
         {
-          q: "¿Puedo cambiar el stack?",
-          a: "Sí, pero las docs asumen este stack. Cambiar pieza por pieza es posible cuando termines el curso.",
+          q: "¿Hacen envíos a domicilio?",
+          a: "Enviamos café y accesorios dentro de la ciudad; para tazas frágiles usamos empaque reforzado.",
         },
         {
-          q: "¿Y si me atoro?",
-          a: "Las docs incluyen una sección de troubleshooting con los 20 errores más comunes. Además tienes las sesiones del curso para preguntar.",
+          q: "¿Tienen opciones descafeinadas o sin lactosa?",
+          a: "Sí, en la barra y en la tienda hay café descafeinado y alternativas de leche vegetal.",
         },
       ],
     },
